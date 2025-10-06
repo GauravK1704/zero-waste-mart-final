@@ -4,6 +4,7 @@ import './App.css';
 import Login from './pages/auth/Login';
 import Register from './pages/auth/Register';
 import Index from './pages/Index';
+import Team from './pages/Team';
 import AuthCallback from './pages/auth/AuthCallback';
 import Dashboard from './pages/Dashboard';
 import NotFound from './pages/NotFound';
@@ -41,6 +42,7 @@ function AppRoutes() {
       <div className="app-container instant-response gpu-accelerated mobile-full-height">
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/team" element={<Team />} />
           <Route element={<AuthLayout />}>
             <Route path="/login" element={<Login />} />
             <Route path="/register" element={<Register />} />

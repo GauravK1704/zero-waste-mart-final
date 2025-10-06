@@ -69,9 +69,6 @@ const Footer: React.FC = () => {
           <p className="text-gray-400 text-sm text-center">
             &copy; {new Date().getFullYear()} Zero Waste Mart. All rights reserved.
           </p>
-          <p className="text-gray-400 text-sm text-center mt-2 flex items-center justify-center">
-            Made with <Heart className="h-4 w-4 text-red-500 mx-1 fill-red-500" /> in India
-          </p>
         </div>
       </div>
     </footer>
