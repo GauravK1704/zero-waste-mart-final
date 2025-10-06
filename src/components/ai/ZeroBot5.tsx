@@ -125,8 +125,8 @@ const ZeroBot5: React.FC<ZeroBot5Props> = ({
             {/* Tabs */}
             <Suspense fallback={<div className="h-10 bg-white border-b animate-pulse"></div>}>
               <ZeroBotTabs
-                activeTab={bot.activeTab as any}
-                setActiveTab={(tab) => bot.setActiveTab(tab as any)}
+                activeTab={bot.activeTab}
+                setActiveTab={(tab: TabType) => bot.setActiveTab(tab)}
                 showAnalytics={showAnalytics}
               />
             </Suspense>

@@ -176,8 +176,17 @@ export type OrderStatus =
   | 'cancelled'
   | 'refunded';
 
-// Re-export Order types from index.d.ts for compatibility
-export type { Order, OrderItem } from './index.d';
+export interface Order {
+  id: string;
+  userId: string;
+  items: Item[];
+  status: OrderStatus;
+  total: number;
+  createdAt: Date | string;
+  updatedAt: Date | string;
+  shippingAddress?: string;
+  paymentMethod?: string;
+}
 
 export interface VerifiedDocument {
   type: string;

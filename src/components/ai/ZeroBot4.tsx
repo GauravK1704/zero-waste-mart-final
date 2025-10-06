@@ -90,8 +90,8 @@ const ZeroBot4: React.FC<ZeroBot4Props> = ({
             
             {/* Tabs */}
             <ZeroBotTabs
-              activeTab={bot.activeTab as any}
-              setActiveTab={(tab: any) => bot.setActiveTab(tab)}
+              activeTab={bot.activeTab}
+              setActiveTab={(tab: TabType) => bot.setActiveTab(tab)}
               showAnalytics={showAnalytics}
             />
             

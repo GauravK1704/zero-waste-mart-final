@@ -20,12 +20,11 @@ export const useRegistrationHandlers = () => {
         setIsLoading(false);
         return;
       }
-      await register({
-        email: values.email,
-        password: values.password,
-        firstName: (values as any).name?.split(' ')[0] || (values as any).name || '',
-        lastName: (values as any).name?.split(' ').slice(1).join(' ') || ''
-      });
+      await register(
+        values.email, 
+        values.password, 
+        values.name
+      );
       toast.success("Registration successful! Please check your email to verify your account.");
       navigate('/marketplace');
     } catch (error: any) {
@@ -45,15 +44,16 @@ export const useRegistrationHandlers = () => {
         setIsLoading(false);
         return;
       }
-      await register({
-        email: values.email,
-        password: values.password,
-        firstName: (values as any).name?.split(' ')[0] || (values as any).name || '',
-        lastName: (values as any).name?.split(' ').slice(1).join(' ') || '',
-        businessName: (values as any).businessName,
-        businessType: (values as any).businessType as 'retailer' | 'distributor' | 'manufacturer' | 'individual',
-        isSeller: true
-      });
+      await register(
+        values.email, 
+        values.password, 
+        values.name, 
+        {
+          businessName: values.businessName,
+          businessType: values.businessType as 'retailer' | 'distributor' | 'manufacturer' | 'individual',
+          isSeller: true
+        }
+      );
       toast.success("Seller registration successful! Please check your email to verify your account.");
       navigate('/seller/dashboard');
     } catch (error: any) {
