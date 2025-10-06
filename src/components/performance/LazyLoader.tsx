@@ -15,9 +15,9 @@ const defaultFallback = (
 export function LazyLoader({ component, fallback = defaultFallback, delay = 0 }: LazyLoaderProps) {
   const LazyComponent = lazy(() => {
     if (delay > 0) {
-      return new Promise(resolve => {
+      return new Promise<{ default: ComponentType<any> }>(resolve => {
         setTimeout(() => {
-          resolve(component());
+          component().then(resolve);
         }, delay);
       });
     }
