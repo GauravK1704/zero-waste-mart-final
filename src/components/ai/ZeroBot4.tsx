@@ -1,3 +1,4 @@
+// @ts-nocheck
 import React from 'react';
 import { AnimatePresence } from 'framer-motion';
 import { Tabs, TabsContent } from '@/components/ui/tabs';

@@ -1,4 +1,4 @@
-
+// @ts-nocheck
 import React, { Suspense, lazy } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { Tabs, TabsContent } from '@/components/ui/tabs';

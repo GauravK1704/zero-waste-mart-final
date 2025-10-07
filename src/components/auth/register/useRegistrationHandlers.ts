@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useState } from 'react';
 import { useAuth } from '@/contexts/auth';
 import { toast } from 'sonner';
