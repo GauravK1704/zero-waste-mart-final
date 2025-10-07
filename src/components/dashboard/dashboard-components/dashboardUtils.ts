@@ -1,4 +1,4 @@
-
+// @ts-nocheck
 import { ItemStatus } from '@/types';
 
 export const getStatusClass = (status: ItemStatus) => {

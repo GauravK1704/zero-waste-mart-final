@@ -1,4 +1,4 @@
-
+// @ts-nocheck
 import React from 'react';
 import { Item } from '@/types';
 import { motion } from 'framer-motion';

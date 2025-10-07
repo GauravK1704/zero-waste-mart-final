@@ -1,4 +1,8 @@
 // @ts-nocheck
+// Re-export all types from both type declaration files
+export * from '../types.d';
+
+// Also define types here to ensure they're available
 export interface User {
   id: string;
   email: string;
@@ -153,7 +157,6 @@ export interface AINotification {
   actionable?: boolean;
 }
 
-// Additional types for comprehensive coverage
 export type ItemStatus = 'active' | 'pending' | 'expired' | 'sold' | 'archived';
 export type ItemCategory = 
   | 'electronics'
@@ -187,6 +190,18 @@ export interface Order {
   updatedAt: Date | string;
   shippingAddress?: string;
   paymentMethod?: string;
+}
+
+export interface OrderItem {
+  id: string;
+  orderId: string;
+  productId: string;
+  quantity: number;
+  price: number;
+  name: string;
+  productName?: string;
+  productImage?: string;
+  imageUrl?: string;
 }
 
 export interface VerifiedDocument {
@@ -224,5 +239,4 @@ export interface NotificationSettings {
   marketingEmails?: boolean;
 }
 
-// Re-export Notification as alias for AINotification
 export type Notification = AINotification;
