@@ -190,6 +190,29 @@ const TopNavbar = () => {
                 <span className="relative z-10">Marketplace</span>
               </Button>
             </motion.div>
+            {/* ✅ New Meet the Team Button (Add this below Marketplace) */}
+            <motion.div 
+              whileHover={{ 
+                scale: 1.08, 
+                y: -4,
+                boxShadow: "0 20px 25px -5px rgba(34, 197, 94, 0.3)" 
+              }} 
+              whileTap={{ scale: 0.95 }}
+              transition={{ 
+                type: "spring", 
+                stiffness: 400, 
+                damping: 25 
+              }}
+            >
+              <Button 
+                variant="ghost" 
+                onClick={() => navigate('/team')}
+                className="font-medium text-gray-700 hover:text-green-600 hover:bg-gradient-to-r hover:from-white hover:to-green-50 transition-all duration-400 relative overflow-hidden group"
+              >
+                <span className="relative z-10">Meet the Team</span>
+              </Button>
+            </motion.div>
+
             <motion.div 
               whileHover={{ 
                 scale: 1.08, 
@@ -359,14 +382,14 @@ const TopNavbar = () => {
             <UserMenu />
           ) : (
             <motion.div whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }}>
-              <Button 
+              {/* <Button 
                 variant="ghost" 
                 size="icon" 
                 onClick={() => navigate('/auth/login')}
                 className="hover:bg-purple-50 hover:text-purple-600 transition-all duration-300"
               >
                 <User className="h-5 w-5" />
-              </Button>
+              </Button> */}
             </motion.div>
           )}
         </div>
