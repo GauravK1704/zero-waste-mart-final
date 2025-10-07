@@ -5,10 +5,11 @@ import { componentTagger } from "lovable-tagger";
 
 // https://vitejs.dev/config/
 export default defineConfig(({ mode }) => ({
+  base: "/", // 👈 ensures correct relative paths
   server: {
     host: "::",
     port: 8080,
-    historyApiFallback: true, // 👈 ensures client-side routing works
+    // historyApiFallback: true, // 👈 ensures client-side routing works
   },
   plugins: [
     react(),
