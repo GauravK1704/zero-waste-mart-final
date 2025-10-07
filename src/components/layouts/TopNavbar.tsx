@@ -206,7 +206,7 @@ const TopNavbar = () => {
             >
               <Button 
                 variant="ghost" 
-                onClick={() => navigate('/team')}
+                onClick={() => navigate('/Team')}
                 className="font-medium text-gray-700 hover:text-green-600 hover:bg-gradient-to-r hover:from-white hover:to-green-50 transition-all duration-400 relative overflow-hidden group"
               >
                 <span className="relative z-10">Meet the Team</span>
